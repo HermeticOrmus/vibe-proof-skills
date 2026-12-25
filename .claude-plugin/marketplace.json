@@ -1,0 +1,15 @@
+{
+  "name": "vibe-proof-skills",
+  "description": "One plugin: the vibe-proof skill for Claude Code.",
+  "owner": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "plugins": [
+    {
+      "name": "vibe-proof",
+      "source": "./",
+      "description": "Security hardening for vibe-coded full-stack apps: parallel audit across frontend, backend, and config, then fixes by severity."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "vibe-proof",
+  "description": "Security hardening for vibe-coded full-stack apps: parallel audit across frontend, backend, and config, then fixes by severity.",
+  "author": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "homepage": "https://github.com/HermeticOrmus/vibe-proof-skills",
+  "repository": "https://github.com/HermeticOrmus/vibe-proof-skills",
+  "license": "MIT",
+  "keywords": ["security", "audit", "hardening", "skills"]
+}
