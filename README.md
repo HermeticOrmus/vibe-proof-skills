@@ -15,6 +15,10 @@
   <img src="https://img.shields.io/badge/Claude_Code-aa8142?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
 </p>
 
+<p align="center">
+  <a href="#install">Install it with one line</a>
+</p>
+
 ---
 
 ## The problem
@@ -56,6 +60,22 @@ Severity order:
 
 ## Install
 
+### One line, in Claude Code
+
+```bash
+claude plugin install vibe-proof --marketplace HermeticOrmus/vibe-proof-skills
+```
+
+This adds the repository as a plugin marketplace and installs the `vibe-proof` plugin from it. The skill then loads as `/vibe-proof:vibe-proof`. `claude plugin validate` says the one-step form needs Claude Code 2.1.275 or later; it was tested on 2.1.358.
+
+### One line, in other agents
+
+```bash
+npx skills add HermeticOrmus/vibe-proof-skills
+```
+
+The [`skills`](https://skills.sh/docs) CLI copies [`skills/vibe-proof/`](skills/vibe-proof/) into the current project for the agents it supports. Tested with `skills` 1.12.2.
+
 ### As a project CLAUDE.md
 
 Drop [`CLAUDE.md`](CLAUDE.md) at the root of your repository. Claude Code picks it up automatically, then ask it to "security audit this project against CLAUDE.md, then fix by severity." Merge with existing project instructions if any.
@@ -64,9 +84,15 @@ Drop [`CLAUDE.md`](CLAUDE.md) at the root of your repository. Claude Code picks 
 curl -o CLAUDE.md https://raw.githubusercontent.com/HermeticOrmus/vibe-proof-skills/main/CLAUDE.md
 ```
 
-### As a Claude Code skill
+### Manual copy (fallback)
 
-The same content is packaged as a skill under [`skills/vibe-proof/`](skills/vibe-proof/) for `~/.claude/skills/`. See the `SKILL.md` inside for installation.
+If you cannot use either one-line way, clone the repository and copy the skill folder into `~/.claude/skills/`:
+
+```bash
+git clone https://github.com/HermeticOrmus/vibe-proof-skills
+mkdir -p ~/.claude/skills
+cp -r vibe-proof-skills/skills/vibe-proof ~/.claude/skills/
+```
 
 ### In Cursor
 
